@@ -29,11 +29,22 @@ Rule metadata works similarly to parser metadata, but is specified for each rule
 **Tags:**  
 * `include` - include a ruleset from global include folder
   
-### Supported software versions
-**Specifier:** `+`  
+### Supported log source versions
+**Specifiers:** `:`  
 **Tags:**  
 * `supported` - names supported version, respective to the parser version, i.e. if the parser is for major version, this will specify the minor versions supported. Can be specified multiple times
-* `not-supported` - as with supported, but names NOT supported versions
+#### Special values
+* `current` - The current version of the log source
+* `all` - All versions of the log source
+  
+### Not supported log source versions
+**Specifiers:** `!`  
+**Tags:**  
+* `supported` - as with supported, but specifies NOT supported versions
+#### Special values
+* `current` - The current version of the log source
+* `all` - All versions of the log source
+  
 #### Special values
 * `current` - The current version of the log source
 * `all` - All versions of the log source
