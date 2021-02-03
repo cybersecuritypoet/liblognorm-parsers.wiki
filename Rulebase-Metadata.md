@@ -16,6 +16,7 @@ Rule metadata works similarly to parser metadata, but is specified for each rule
 2. Includes
 3. Supported software versions
 4. Parser ID
+5. Rule metadata
 
 ### Origin Metadata
 **Specifier:** `@`  
